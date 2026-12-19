@@ -6,6 +6,10 @@ const taskSchema = new mongoose.Schema(
       type: String,
       required: [true, 'Task title is required'],
       trim: true,
+      validate: {
+  validator: (value) => value.trim().length > 0,
+  message: 'Task title cannot be empty',
+},
       minlength: [3, 'Title must be at least 3 characters long'],
       maxlength: [100, 'Title cannot be longer than 100 characters'],
     },
