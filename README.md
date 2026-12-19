@@ -178,12 +178,21 @@ AI-assisted development tools were used during the development process.
 
 AI-generated suggestions were reviewed and tested during development.
 
+## Known Limitations
+
+- **No user authentication:** The application does not currently support user registration or login. Tasks are stored in a shared collection rather than being associated with individual users.
+- **No live deployment:** The application is currently configured to run locally. A deployed version and public live demo are not available.
+- **Basic task management:** The current version focuses on core CRUD operations, search, and status filtering. Advanced features such as task reminders, notifications, and analytics are not implemented.
+- **No automated test suite:** API functionality and major workflows have been manually tested using Postman and the application interface. Automated unit and integration tests are future improvements.
+
 ## Future Improvements
 
-- User authentication and authorization
-- User-specific task management
-- Dashboard analytics
-- Deployment and live demo
+- Add secure user authentication and user-specific task management.
+- Deploy the frontend, backend, and database-connected application.
+- Introduce task reminders and notifications.
+- Add automated unit and integration tests.
+- Build analytics and productivity reports.
+
 
 ## Author
 
