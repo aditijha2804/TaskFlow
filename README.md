@@ -15,6 +15,12 @@ TaskFlow is a full-stack task management application built using the MERN stack.
 - Dashboard summary showing total, pending, and completed tasks.
 - Store task data in MongoDB Atlas.
 
+## Application Screenshot
+
+### TaskFlow Dashboard
+
+![TaskFlow Dashboard](screenshots/TaskFlow-Dashboard.png)
+
 ## Tech Stack
 
 **Frontend**
